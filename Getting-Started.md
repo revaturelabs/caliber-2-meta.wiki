@@ -43,4 +43,20 @@ The following instructions assume that you have a few things already set up:
     - Go to the environment tab and create and environment variable named "DEV_CENTRAL_CONFIG_REPO" and set the value to the path of the centralized configurations repo.
 
 ### Run the services:
-  
+  - In STS, all of the services must be run as a Spring Boot App
+  - Some services are dependent on other services and must be run in a particular order:
+    - First, run CaliberEureka
+    - Second, run ConfigServer
+    - Now you may start the rest of the services in any order, including all at once.
+
+### Running the Angular front end
+  - In a command line, navigate to the frontend directory of caliber-2-meta
+  - Install the dependencies:
+    
+    `npm install`
+
+  - run the Angular development server
+
+    `ng serve -o`
+
+  - This should have opened a new tab in your browser that is running the application. By default this will run on localhost:4200
