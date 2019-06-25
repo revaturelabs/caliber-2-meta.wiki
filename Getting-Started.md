@@ -43,6 +43,7 @@ The following instructions assume that you have a few things already set up:
     - Go to the environment tab and create and environment variable named "DEV_CENTRAL_CONFIG_REPO" and set the value to the path of the centralized configurations repo.
 
 ### Run the services:
+  - Restart Eclipse, or STS: If you set up windows, or OS environment variables, you need to restart your IDE for the program to have access to the OS environment variables.
   - In STS, all of the services must be run as a Spring Boot App
   - Some services are dependent on other services and must be run in a particular order:
     - First, run CaliberEureka
