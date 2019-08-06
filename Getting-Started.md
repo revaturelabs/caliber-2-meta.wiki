@@ -22,6 +22,16 @@ The following instructions assume that you have a few things already set up:
 
     `meta git update`
 
+  - Checkout each service into dev branch:
+     
+     cd into a service
+
+     `git checkout dev`
+
+     `cd ..`
+
+     cd into the next service and repeat
+
   - Import projects into STS:
     
     - In STS, got to file -> import -> existing maven projects
@@ -48,6 +58,7 @@ The following instructions assume that you have a few things already set up:
   - Some services are dependent on other services and must be run in a particular order:
     - First, run CaliberEureka
     - Second, run ConfigServer
+    - Third, run CaliberZuul
     - Now you may start the rest of the services in any order, including all at once.
 
 ### Running the Angular front end
@@ -61,3 +72,5 @@ The following instructions assume that you have a few things already set up:
     `ng serve -o`
 
   - This should have opened a new tab in your browser that is running the application. By default this will run on localhost:4200
+
+- services may require some time to work as intended based on the specifications of your computer.
