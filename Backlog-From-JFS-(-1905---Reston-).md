@@ -9,3 +9,5 @@
 
 #### Login feature
 * The assessment category has an owner field that will take the logged-in user and set that as the owner. There is no login feature yet so this is just populated with the value 1 at the moment.
+#### Front-End
+* Consistency in error handling between the different trainer features.  When editing a trainer, an error message should display, but not close the modal.  This feature is present in the add trainer feature, and should be reflected in the edit trainer feature. 
