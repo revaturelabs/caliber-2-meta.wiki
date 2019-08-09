@@ -6,3 +6,6 @@
 
 ### Category Service ###
 * Research the rxjs library and implementing observables and sequences into the service class properly. probably just adding some micro-text that says click do deactivate. 
+
+#### Login feature
+* The assessment category has an owner field that will take the logged-in user and set that as the owner. There is no login feature yet so this is just populated with the value 1 at the moment.
