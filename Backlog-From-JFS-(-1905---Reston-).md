@@ -5,7 +5,7 @@
 * Specifically within the category settings, when going to edit a category the fields don't automatically populate when a category is selected when using Chrome. This feature seems to work as intended when using Firefox/Edge. Haven't tested other browsers.
 
 ### Category Service ###
-* Research the rxjs library and implementing observables and sequences into the service class properly. probably just adding some micro-text that says click do deactivate. 
+* Research the rxjs library and implementing observables and sequences into the service class or component properly. probably just adding some micro-text that says click do deactivate. 
 
 #### Login feature
 * The assessment category has an owner field that will take the logged-in user and set that as the owner. There is no login feature yet so this is just populated with the value 1 at the moment.
