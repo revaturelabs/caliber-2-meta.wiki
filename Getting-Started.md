@@ -75,6 +75,8 @@ The following instructions assume that you have a few things already set up:
 
 ### Notes
   - If the home page and/or the reports page does not work, in Angular run :
+
+
      `npm install ng2-charts@2.2.3 --save` and `npm install chart.js --save`
 
 
